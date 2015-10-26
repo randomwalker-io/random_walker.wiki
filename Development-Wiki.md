@@ -1,0 +1,1 @@
+This Wiki provides the ideas for the development of the Web application.
